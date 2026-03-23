@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { getAllStationNames } from '../utils/router'
 
 // Replace with your Web3Forms access key from https://web3forms.com
-const WEB3FORMS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY'
+const WEB3FORMS_KEY = '6cde6ecd-9909-45b2-b7b9-2b7fc9a082d0'
 
 const ALL_STATIONS = getAllStationNames().sort()
 
