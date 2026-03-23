@@ -1,0 +1,1922 @@
+{
+  "metadata": {
+    "created": "2026-01-02",
+    "description": "Montreal Metro optimal car positions dataset extracted from PDF exit maps",
+    "version": "1.0",
+    "lines": {
+      "green": {
+        "train_cars": 9,
+        "color_hex": "#00A54F"
+      },
+      "orange": {
+        "train_cars": 9,
+        "color_hex": "#FF7900"
+      },
+      "blue": {
+        "train_cars": 6,
+        "color_hex": "#009DDC"
+      },
+      "yellow": {
+        "train_cars": 9,
+        "color_hex": "#FFD200"
+      }
+    }
+  },
+  "stations": [
+    {
+      "station": "Angrignon",
+      "slug": "angrignon",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 4}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 6}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Verdun",
+      "slug": "verdun",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 1}, {"car": 2}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 7}, {"car": 8}, {"car": 9}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Jolicoeur",
+      "slug": "jolicoeur",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 5}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 5}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Monk",
+      "slug": "monk",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 5}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 5}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "De l'Église",
+      "slug": "de_leglise",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4, "note": "De l'Église"},
+                {"car": 9, "note": "Wellington"}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Wellington"},
+                {"car": 6, "note": "De l'Église"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "LaSalle",
+      "slug": "lasalle",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 6}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 2}, {"car": 3}, {"car": 4}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Charlevoix",
+      "slug": "charlevoix",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 3}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 7}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Lionel-Groulx",
+      "slug": "lionel_groulx",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Transfer Only"},
+                {"car": 4, "note": "Transfer Only"},
+                {"car": 6, "note": "Exit + Transfer"},
+                {"car": 9, "note": "Exit + Transfer"}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2, "note": "Exit + Transfer"},
+                {"car": 3, "note": "Exit + Transfer"},
+                {"car": 7, "note": "Transfer Only"},
+                {"car": 8, "note": "Transfer Only"}
+              ]
+            }
+          ]
+        },
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9, "note": "Transfer Only"},
+                {"car": 6, "note": "Transfer Only"},
+                {"car": 4, "note": "Exit + Transfer"},
+                {"car": 1, "note": "Exit + Transfer"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2, "note": "Transfer Only"},
+                {"car": 3, "note": "Transfer Only"},
+                {"car": 7, "note": "Exit + Transfer"},
+                {"car": 8, "note": "Exit + Transfer"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Atwater",
+      "slug": "atwater",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 2}, {"car": 6}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 4}, {"car": 8}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Guy-Concordia",
+      "slug": "guy_concordia",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Guy"},
+                {"car": 9, "note": "St Mathieu"}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "St Mathieu"},
+                {"car": 9, "note": "Guy"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Peel",
+      "slug": "peel",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 5},
+                {"car": 6},
+                {"car": 7}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 5},
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "McGill",
+      "slug": "mcgill",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "La Baie/Union"},
+                {"car": 2, "note": "La Baie/Union"},
+                {"car": 3, "note": "La Baie/Union"},
+                {"car": 6, "note": "Eaton Center/McGill College"},
+                {"car": 8, "note": "Eaton Center/McGill College"},
+                {"car": 9, "note": "Eaton Center/McGill College"}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Eaton Center/McGill College"},
+                {"car": 2, "note": "Eaton Center/McGill College"},
+                {"car": 4, "note": "Eaton Center/McGill College"},
+                {"car": 7, "note": "La Baie/Union"},
+                {"car": 8, "note": "La Baie/Union"},
+                {"car": 9, "note": "La Baie/Union"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Place-des-Arts",
+      "slug": "place_des_arts",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9, "note": "De Bleury"},
+                {"car": 5, "note": "Jeanne-Mance/President Kennedy"},
+                {"car": 4, "note": "Jeanne-Mance/President Kennedy"},
+                {"car": 3, "note": "Place des arts"}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "De Bleury"},
+                {"car": 5, "note": "Jeanne-Mance/President Kennedy"},
+                {"car": 6, "note": "Jeanne-Mance/President Kennedy"},
+                {"car": 7, "note": "Place des arts"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Saint-Laurent",
+      "slug": "saint_laurent",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 8},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Berri-UQAM",
+      "slug": "berri",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Yellow Line"},
+                {"car": 2, "note": "Côte-Vertu"},
+                {"car": 7},
+                {"car": 8, "note": "Mont-morency"}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Yellow Line"},
+                {"car": 2},
+                {"car": 6, "note": "Côte-Vertu"},
+                {"car": 7, "note": "Mont-morency"}
+              ]
+            }
+          ]
+        },
+        {
+          "line": "yellow",
+          "directions": [
+            {
+              "terminal": "Longueuil",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6, "note": "Exit + Angrignon + Orange Line"},
+                {"car": 4, "note": "Exit + Honoré Beaugrand + Orange Line"}
+              ]
+            },
+            {
+              "terminal": "Berri-UQAM",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3, "note": "Exit + Angrignon + Orange Line"},
+                {"car": 7, "note": "Exit + Honoré Beaugrand + Orange Line"}
+              ]
+            }
+          ]
+        },
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 8, "note": "Yellow Line"},
+                {"car": 7, "note": "Exit + Honoré-Beaugrand"},
+                {"car": 5, "note": "Angrignon"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2, "note": "Yellow Line"},
+                {"car": 3, "note": "Exit + Honoré-Beaugrand"},
+                {"car": 5, "note": "Angrignon"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Beaudry",
+      "slug": "beaudry",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Papineau",
+      "slug": "papineau",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Frontenac",
+      "slug": "frontenac",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 7}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 3}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Préfontaine",
+      "slug": "prefontaine",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 7}]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 3}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Joliette",
+      "slug": "joliette",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Pie-IX",
+      "slug": "pie_ix",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 7},
+                {"car": 8}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4},
+                {"car": 5},
+                {"car": 7},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Viau",
+      "slug": "viau",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1},
+                {"car": 2},
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 8},
+                {"car": 9}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Assomption",
+      "slug": "assomption",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 8},
+                {"car": 9}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Cadillac",
+      "slug": "cadillac",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 3},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 7},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Langelier",
+      "slug": "langelier",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 5},
+                {"car": 6},
+                {"car": 7}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Radisson",
+      "slug": "radisson",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 3},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 7},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Honoré-Beaugrand",
+      "slug": "honore_beaugrand",
+      "lines": [
+        {
+          "line": "green",
+          "directions": [
+            {
+              "terminal": "Honoré-Beaugrand",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Angrignon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 7}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Côte-Vertu",
+      "slug": "cote_vertu",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 6}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 4}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Du Collège",
+      "slug": "du_college",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9, "note": "Du Collège"},
+                {"car": 1, "note": "Cartier"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Du Collège"},
+                {"car": 9, "note": "Cartier"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "De la Savane",
+      "slug": "de_la_savane",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 9}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 1}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Namur",
+      "slug": "namur",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 9}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 1}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Plamondon",
+      "slug": "plamondon",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9, "note": "Plamondon + Barclay"},
+                {"car": 1, "note": "Van Horne"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Plamondon + Barclay"},
+                {"car": 9, "note": "Van Horne"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Côte-Sainte-Catherine",
+      "slug": "cote_sainte_catherine",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 5},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 4}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Villa-Maria",
+      "slug": "villa_maria",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 1}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 9}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Vendôme",
+      "slug": "vendome",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 5},
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Place-Saint-Henri",
+      "slug": "place_saint_henri",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 6}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 4}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Georges-Vanier",
+      "slug": "georges_vanier",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Lucien-L'Allier",
+      "slug": "lucien_l_allier",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 1}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 9}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Bonaventure",
+      "slug": "bonaventure",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 7}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Square-Victoria",
+      "slug": "square_victoria",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9},
+                {"car": 7},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1},
+                {"car": 3},
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Place-d'Armes",
+      "slug": "place_d_armes",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 6},
+                {"car": 5}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Champ-de-Mars",
+      "slug": "champ_de_mars",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Sherbrooke",
+      "slug": "sherbrooke",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 6}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 4}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Mont-Royal",
+      "slug": "mt_royal",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1},
+                {"car": 2},
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 8},
+                {"car": 9}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Laurier",
+      "slug": "laurier",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9, "note": "Saint-Joseph"},
+                {"car": 1, "note": "Laurier"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Saint-Joseph"},
+                {"car": 9, "note": "Laurier"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Rosemont",
+      "slug": "rosemont",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 8},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Beaubien",
+      "slug": "beaubien",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 6},
+                {"car": 5}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Jarry",
+      "slug": "jarry",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1},
+                {"car": 2}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 8},
+                {"car": 9}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Crémazie",
+      "slug": "cremazie",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 5},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Sauvé",
+      "slug": "sauve",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Henri-Bourassa",
+      "slug": "henri_bourassa",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [{"car": 3}]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 7},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Cartier",
+      "slug": "cartier",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4, "note": "Exit under construction"},
+                {"car": 2}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 8}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "De la Concorde",
+      "slug": "de_la_concorde",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Montmorency",
+      "slug": "montmorency",
+      "lines": [
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 8},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Jean-Drapeau",
+      "slug": "jean_drapeau",
+      "lines": [
+        {
+          "line": "yellow",
+          "directions": [
+            {
+              "terminal": "Longueuil",
+              "elevator_cars": [5],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 6},
+                {"car": 7}
+              ]
+            },
+            {
+              "terminal": "Berri-UQAM",
+              "elevator_cars": [5],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4},
+                {"car": 6},
+                {"car": 7}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Longueuil",
+      "slug": "longueuil",
+      "lines": [
+        {
+          "line": "yellow",
+          "directions": [
+            {
+              "terminal": "Longueuil",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 5}
+              ]
+            },
+            {
+              "terminal": "Berri-UQAM",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 5},
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Snowdon",
+      "slug": "snowdon",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 4},
+                {"car": 6}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1},
+                {"car": 3},
+                {"car": 5}
+              ]
+            }
+          ]
+        },
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 8, "note": "Exit + Transfer"},
+                {"car": 6, "note": "Exit + Transfer"},
+                {"car": 4, "note": "Exit + Transfer"},
+                {"car": 2, "note": "Exit + Transfer"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2, "note": "Exit + Transfer"},
+                {"car": 4, "note": "Exit + Transfer"},
+                {"car": 6, "note": "Exit + Transfer"},
+                {"car": 8, "note": "Exit + Transfer"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Côte-des-Neiges",
+      "slug": "cote_des_neiges",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Université-de-Montréal",
+      "slug": "udm",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Édouard-Montpetit",
+      "slug": "edouard_montpetit",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3},
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Outremont",
+      "slug": "outremont",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 6}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Acadie",
+      "slug": "acadie",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Parc",
+      "slug": "parc",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "De Castelnau",
+      "slug": "de_castelnau",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Jean-Talon",
+      "slug": "jean_talon",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Montmorency"},
+                {"car": 6, "note": "Côte-Vertu"}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Côte-Vertu"},
+                {"car": 5, "note": "Montmorency"}
+              ]
+            }
+          ]
+        },
+        {
+          "line": "orange",
+          "directions": [
+            {
+              "terminal": "Montmorency",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 9, "note": "Exit"},
+                {"car": 8, "note": "Exit"},
+                {"car": 4, "note": "Blue line"}
+              ]
+            },
+            {
+              "terminal": "Côte-Vertu",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Exit"},
+                {"car": 2, "note": "Exit"},
+                {"car": 6, "note": "Blue line"},
+                {"car": 7, "note": "Blue line"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Fabre",
+      "slug": "fabre",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Papineau"},
+                {"car": 6, "note": "Fabre"}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Fabre"},
+                {"car": 6, "note": "D'Iberville"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "D'Iberville",
+      "slug": "d_iberville",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "D'Iberville"},
+                {"car": 6, "note": "Louis-Hébert"}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 1, "note": "Louis-Hébert"},
+                {"car": 6, "note": "D'Iberville"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Saint-Michel",
+      "slug": "saint_michel",
+      "lines": [
+        {
+          "line": "blue",
+          "directions": [
+            {
+              "terminal": "Saint-Michel",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 2},
+                {"car": 3}
+              ]
+            },
+            {
+              "terminal": "Snowdon",
+              "elevator_cars": [],
+              "exit_cars": [
+                {"car": 4},
+                {"car": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

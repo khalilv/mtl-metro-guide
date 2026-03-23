@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@keyframes panel-slide-up {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0%);   }
+}
+
+@keyframes panel-slide-down {
+  from { transform: translateY(0%);   }
+  to   { transform: translateY(100%); }
+}
+
+.panel-enter {
+  animation: panel-slide-up 0.38s cubic-bezier(0.32, 0.72, 0, 1) forwards;
+}
+
+.panel-exit {
+  animation: panel-slide-down 0.28s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
